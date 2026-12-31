@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Think on an infinite canvas: add notes, cards, shapes, and connectors, run a mind-map auto-layout, and export a PNG or a PDF. Five self-built templates and self-built shape sets — no Miro, Whimsical, or Excalidraw asset is reused. Local-first and single-user: no servers, no accounts, no telemetry, and no real-time collaboration (that is a later version). Free tier exports up to 3 boards per month with a watermark. Pro is a one-time $49." />
+  <title>BoardMind — Whiteboard & mind map, local-first</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-192.svg" />
+  <link rel="apple-touch-icon" href="icons/icon-192.svg" />
+  <meta name="theme-color" content="#7c3aed" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/themes.css" />
+</head>
+<body data-theme="light">
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon-44.svg" alt="" width="28" height="28" />
+      <div>
+        <h1>BoardMind</h1>
+        <p class="tagline">Whiteboard & mind map, local-first</p>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+  </header>
+
+  <main id="module-mount"></main>
+
+  <footer>
+    <p class="muted">BoardMind — Whiteboard & mind map, local-first. All data stays on your device.</p>
+  </footer>
+
+  <script>window.PRODUCT_CONFIG = {
+  "name": "BoardMind",
+  "modules": [
+    "db",
+    "boardmind",
+    "pro"
+  ],
+  "primaryTab": "boardmind",
+  "modulesCfg": {
+    "db": {
+      "name": "boardmind",
+      "version": 1,
+      "stores": [
+        {
+          "name": "boards",
+          "keyPath": "id",
+          "indexes": [
+            {
+              "name": "updatedAt",
+              "keyPath": "updatedAt"
+            }
+          ]
+        },
+        {
+          "name": "shapes",
+          "keyPath": "id"
+        },
+        {
+          "name": "templates",
+          "keyPath": "id"
+        }
+      ]
+    },
+    "boardmind": {
+      "freeExportLimit": 3
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "",
+  "proKey": "boardmind",
+  "proPrice": "49",
+  "about": {
+    "name": "BoardMind",
+    "body": "<p>BoardMind is a local-first whiteboard and mind map. You think on an infinite canvas: add notes, cards, shapes, and connectors, run a mind-map auto-layout, and export a PNG, a PDF, or JSON. All data stays on your device. No servers, no accounts, no telemetry, and no AI generation.</p><h3>Templates and shapes</h3><p>All templates, shapes, and style packs are self-built for BoardMind. We do not reuse or resell assets from Miro, Whimsical, Excalidraw, or any other tool.</p><h3>Collaboration</h3><p>BoardMind is local-first and single-user in this version. There is no real-time collaboration, no cloud sync, and no account. Real-time collaboration is planned for a later version.</p><h3>Payments and license</h3><p>Pro is a one-time payment through our payment provider (Paddle). The license key is checked by our license verification service (a Cloudflare Worker). Your key is not stored beyond that verification.</p><h3>Limits</h3><p>The free tier exports up to 3 boards per month (PNG/JSON) with a watermark, across all shapes and the five self-built templates. Pro is a one-time payment that unlocks unlimited exports, no watermark, PDF export, and theme/style packs.</p>"
+  }
+};</script>
+  <script type="module" src="js/boot.js"></script>
+</body>
+</html>
