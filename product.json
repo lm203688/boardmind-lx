@@ -1,0 +1,124 @@
+{
+  "name": "BoardMind",
+  "shortName": "Board",
+  "tagline": "Whiteboard & mind map, local-first",
+  "description": "Think on an infinite canvas: add notes, cards, shapes, and connectors, run a mind-map auto-layout, and export a PNG or a PDF. Five self-built templates and self-built shape sets — no Miro, Whimsical, or Excalidraw asset is reused. Local-first and single-user: no servers, no accounts, no telemetry, and no real-time collaboration (that is a later version). Free tier exports up to 3 boards per month with a watermark. Pro is a one-time $49.",
+  "theme": "#7c3aed",
+  "category": "Productivity",
+  "price": 49,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "board",
+  "free": {
+    "text": "Up to 3 board exports per month (PNG/JSON), all shapes and the five self-built templates, with a watermark on PNG",
+    "aiLimit": "3 exports per month"
+  },
+  "pro": {
+    "text": "Unlimited exports, no watermark, PDF export, and theme/style packs",
+    "price": "$49 once"
+  },
+  "features": [
+    "Infinite canvas — pan and zoom with grid snapping",
+    "Six shape kinds — note, card, rectangle, circle, text, and arrow",
+    "Connectors with arrowheads that stay attached as nodes move",
+    "Mind-map auto-layout — left-right and top-down trees",
+    "Five self-built templates — brainstorm, roadmap, SWOT, retrospective, and meeting notes",
+    "PNG export (Free tier: up to 3 per month, with a watermark)",
+    "JSON export to save and reload your board",
+    "PDF export (Pro)",
+    "Five theme/style packs — colour and node styles applied globally (Pro)",
+    "Autosave to local storage (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Templates",
+      "value": "All templates, shapes, and style packs are self-built for BoardMind; no Miro, Whimsical, or Excalidraw asset is reused or resold"
+    },
+    {
+      "label": "Canvas",
+      "value": "Infinite canvas with pan, zoom, grid snapping, mind-map auto-layout, and connectors"
+    },
+    {
+      "label": "Payments",
+      "value": "Pro is a one-time payment through our payment provider (Paddle); the license key is verified by our license service (a Cloudflare Worker)"
+    },
+    {
+      "label": "Price",
+      "value": "$49 one-time (Pro); Free tier with up to 3 board exports per month"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry; boards are stored and exported on your device. No real-time collaboration or cloud sync in this version"
+    }
+  ],
+  "comparison": {
+    "title": "BoardMind vs subscription whiteboards",
+    "headers": [
+      "BoardMind",
+      "Subscription whiteboards"
+    ],
+    "rows": [
+      [
+        "$49 once",
+        "$20+/month"
+      ],
+      [
+        "Local single-user, offline",
+        "Cloud boards, account"
+      ],
+      [
+        "100% on-device",
+        "Team plans required"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "What can I do with BoardMind?",
+      "a": "Think on an infinite canvas. You add notes, cards, shapes, and connectors, run a mind-map auto-layout, and export a PNG, a PDF, or JSON. Everything is local and single-user."
+    },
+    {
+      "q": "Where do the templates come from?",
+      "a": "All templates, shapes, and style packs are built by us for BoardMind. We do not reuse or resell assets from Miro, Whimsical, Excalidraw, or any other tool."
+    },
+    {
+      "q": "Is there real-time collaboration?",
+      "a": "Not in this version. BoardMind is local-first and single-user, with no servers, no accounts, and no cloud sync. Real-time collaboration is planned for a later version."
+    },
+    {
+      "q": "What does the export produce?",
+      "a": "A PNG of the current view (free tier: up to 3 per month, with a watermark), a PDF (Pro), and JSON to save and reload your board. Export is local — nothing is uploaded."
+    },
+    {
+      "q": "What is the free limit?",
+      "a": "The free tier exports up to 3 boards per month (PNG/JSON) with a watermark, across all shapes and the five self-built templates. Pro removes the limit and watermark and adds PDF export and theme/style packs."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$49 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + infinite local canvas + mind-map auto-layout, with no subscription, no cloud account, and no AI generation.",
+  "keywords": [
+    "whiteboard",
+    "mind map",
+    "canvas",
+    "brainstorm",
+    "flowchart",
+    "diagram",
+    "notes",
+    "infinite canvas",
+    "local",
+    "offline",
+    "privacy",
+    "single-user"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "BoardMind: whiteboard & mind map, built locally, $49 once.",
+  "ai": "",
+  "crossLinks": []
+}
