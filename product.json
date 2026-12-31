@@ -1,5 +1,5 @@
 {
-  "name": "BoardMind",
+  "name": "BoardMindLy",
   "shortName": "Board",
   "tagline": "Whiteboard & mind map, local-first",
   "description": "Think on an infinite canvas: add notes, cards, shapes, and connectors, run a mind-map auto-layout, and export a PNG or a PDF. Five self-built templates and self-built shape sets — no Miro, Whimsical, or Excalidraw asset is reused. Local-first and single-user: no servers, no accounts, no telemetry, and no real-time collaboration (that is a later version). Free tier exports up to 3 boards per month with a watermark. Pro is a one-time $49.",
@@ -36,7 +36,7 @@
   "facts": [
     {
       "label": "Templates",
-      "value": "All templates, shapes, and style packs are self-built for BoardMind; no Miro, Whimsical, or Excalidraw asset is reused or resold"
+      "value": "All templates, shapes, and style packs are self-built for BoardMindLy; no Miro, Whimsical, or Excalidraw asset is reused or resold"
     },
     {
       "label": "Canvas",
@@ -56,9 +56,9 @@
     }
   ],
   "comparison": {
-    "title": "BoardMind vs subscription whiteboards",
+    "title": "BoardMindLy vs subscription whiteboards",
     "headers": [
-      "BoardMind",
+      "BoardMindLy",
       "Subscription whiteboards"
     ],
     "rows": [
@@ -78,16 +78,16 @@
   },
   "faq": [
     {
-      "q": "What can I do with BoardMind?",
+      "q": "What can I do with BoardMindLy?",
       "a": "Think on an infinite canvas. You add notes, cards, shapes, and connectors, run a mind-map auto-layout, and export a PNG, a PDF, or JSON. Everything is local and single-user."
     },
     {
       "q": "Where do the templates come from?",
-      "a": "All templates, shapes, and style packs are built by us for BoardMind. We do not reuse or resell assets from Miro, Whimsical, Excalidraw, or any other tool."
+      "a": "All templates, shapes, and style packs are built by us for BoardMindLy. We do not reuse or resell assets from Miro, Whimsical, Excalidraw, or any other tool."
     },
     {
       "q": "Is there real-time collaboration?",
-      "a": "Not in this version. BoardMind is local-first and single-user, with no servers, no accounts, and no cloud sync. Real-time collaboration is planned for a later version."
+      "a": "Not in this version. BoardMindLy is local-first and single-user, with no servers, no accounts, and no cloud sync. Real-time collaboration is planned for a later version."
     },
     {
       "q": "What does the export produce?",
@@ -118,7 +118,7 @@
     "single-user"
   ],
   "jsonldType": "SoftwareApplication",
-  "social": "BoardMind: whiteboard & mind map, built locally, $49 once.",
+  "social": "BoardMindLy: whiteboard & mind map, built locally, $49 once.",
   "ai": "",
   "crossLinks": []
 }
