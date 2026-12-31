@@ -1,4 +1,4 @@
-/* BoardMind business module — local-first whiteboard / mind map PWA.
+/* BoardMindLy business module — local-first whiteboard / mind map PWA.
    Infinite canvas (pan/zoom/grid), notes/cards/shapes/connectors, mind-map auto-layout,
    5 self-built templates, PNG/PDF/JSON export, autosave to IndexedDB. Free: up to 3 board
    exports per month with a watermark. Pro: unlimited, no watermark, PDF, theme packs.
@@ -173,7 +173,7 @@ function renderBoardCanvas(canvas, board, opts) {
   if (opts && opts.watermark) {
     g.setTransform(1, 0, 0, 1, 0, 0);
     g.globalAlpha = 0.35; g.fillStyle = '#111827'; g.font = '700 16px sans-serif'; g.textAlign = 'right';
-    g.fillText('BoardMind', canvas.width - 20, canvas.height - 20);
+    g.fillText('BoardMindLy', canvas.width - 20, canvas.height - 20);
     g.globalAlpha = 1;
   }
   g.restore();
