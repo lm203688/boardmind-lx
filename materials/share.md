@@ -1,3 +1,3 @@
-## BoardMind — social share line
+## BoardMindLy — social share line
 
-BoardMind: whiteboard & mind map, built locally, $49 once.
+BoardMindLy: whiteboard & mind map, built locally, $49 once.
