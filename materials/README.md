@@ -1,4 +1,4 @@
-# BoardMind
+# BoardMindLy
 > Whiteboard & mind map, local-first
 Think on an infinite canvas: add notes, cards, shapes, and connectors, run a mind-map auto-layout, and export a PNG or a PDF. Five self-built templates and self-built shape sets — no Miro, Whimsical, or Excalidraw asset is reused. Local-first and single-user: no servers, no accounts, no telemetry, and no real-time collaboration (that is a later version). Free tier exports up to 3 boards per month with a watermark. Pro is a one-time $49.
 ## Features
