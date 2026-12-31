@@ -1,0 +1,16 @@
+{
+  "name": "BoardMind",
+  "short_name": "Board",
+  "description": "Think on an infinite canvas: add notes, cards, shapes, and connectors, run a mind-map auto-layout, and export a PNG or a PDF. Five self-built templates and self-built shape sets — no Miro, Whimsical, or Excalidraw asset is reused. Local-first and single-user: no servers, no accounts, no telemetry, and no real-time collaboration (that is a later version). Free tier exports up to 3 boards per month with a watermark. Pro is a one-time $49.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#7c3aed",
+  "orientation": "any",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-44.svg", "sizes": "44x44", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
